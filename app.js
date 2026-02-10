@@ -6,6 +6,8 @@ function vazifaQoshish() {
   const text = input.value.trim();
   if (text.length === 0) return;
 
+vazifaQoshish.push()
+
   // li element yartadi
   const li = document.createElement("li");
   // input element yaratadi
